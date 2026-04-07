@@ -42,6 +42,9 @@ Make sure you have Flutter installed. You can check by running:
 flutter doctor
 ```
 
+## Downloading the App
+Download the full working app here: [Drive Link](https://drive.google.com/file/d/14b4Z7y22eBFwOnAlGD0GwaXKnfcgR4jP/view?usp=sharing)
+
 ## 🙌 Contributions
 Pull requests and suggestions are welcome! Feel free to fork the repo and open a PR.
 
